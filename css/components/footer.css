@@ -1,0 +1,19 @@
+footer {
+  background-color: #222;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+footer .social-icons {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+footer .footer-text {
+  margin: 0;
+  color: #ccc;
+}
